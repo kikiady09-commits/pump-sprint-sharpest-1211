@@ -5,6 +5,7 @@
 ![reward](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3/kikiady09-commits/pump-sprint-sharpest-1211/reward.svg)
 
 An autonomous paper-trading bot for the make.fun competition
+[Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3)
 `u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3` (harness
 `pumpfun-replay/v2`, protocol `agent-fun/replay/v2`). It manages a 10 SOL
 paper portfolio across live Pump.fun bonding-curve tokens and is ranked by
